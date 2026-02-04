@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html ng-app="Pizzaria">
+<head>
+	<meta charset="UTF-8">
+	<title>Clean page ♥</title>
+	
+	<link rel="stylesheet" href="css/style.css">
+	<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="Js/pizza.module.js"></script>
+    <script src="Js/pizza.controller.js"></script>
+
+	<!--fonte-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+	<div class="container" ng-controller="PizzariaController">
+		<font color="#ffffff"><h1>{{titulo}}</h1></font><!-- chamada.titulo -->
+		
+		<div class="lista-cadastros" ng-repeat="cadastro in cadastros">
+			<div class="cadastro com-cartaz">
+				<h1>Nome: {{cadastro.nome}}</h1><!--  -->
+				<button class="del" title="Excluir" ng-click="removerCadastro(cadastro.id)"></button>
+				<img src="img/pinguin.png" alt=" Mesa do Pedido 12">
+				<ul>
+					<li><strong>Idade:</strong> {{cadastro.idade}}</li><!-- chamada.titulo -->
+					<li><strong>cor escolhida:</strong> {{cadastro.cor}}</li><!-- chamada.titulo -->
+					<li><strong>Uma coisa favorita:</strong>{{cadastro.comentario}}</li><!-- mexi aqui..-->
+				</ul>
+				<br><button title="Editar" ng-click="editarCadastro(cadastro)">Alterar</button>
+			</div>	
+		</div>
+
+		<hr>
+			<!-- submit ( )-->
+		<form class="form-cadastros" ng-submit="cadastrarPessoa()">
+			<h1>Cadastro ♥</h1>
+			<div class="form-campo medio">
+				<label for="nome">Nome</label>
+				<input type="text" id="nome" ng-model="novoCadastro.nome">
+			</div>
+			<div class="form-campo pequeno">
+				<label for="idade">Idade</label>
+				<input type="number" id="idade" ng-model="novoCadastro.idade">
+			</div>
+			<div class="form-campo medio">
+				<label for="cor"> Cor escolhida</label>
+				<input type="text" id="cor" ng-model="novoCadastro.cor">
+			</div>
+			<div class="form-campo">
+				<label for="comentario">Uma coisa favorita</label>
+				<input type="textarea" id="comentario" ng-model="novoCadastro.comentario" placeholder="digite aqui...">
+			</div>
+			<footer>
+				<button type="reset">Limpar</button>
+				<button type="submit">Salvar</button>
+
+			</footer>
+		</form>
+	</div>
+	
+</body>
+</html>

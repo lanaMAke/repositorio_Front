@@ -1,0 +1,169 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto+Condensed:400,300,400italic,700,700italic,300italic);
+@import url(https://cdnjs.cloudflare.com/ajax/libs/normalize/4.1.1/normalize.min.css);
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Roboto Condensed', sans-serif;
+	padding: 0 20px 200px;
+	background-image: url('../img/Fundo.png');
+	background-attachment: fixed;
+}
+
+h1 {
+	font-family: "Montserrat", sans-serif;
+  	font-optical-sizing: auto;
+  	font-weight: 250;
+  	font-style: normal;
+	font-size: 80px;
+}
+
+input, textarea {
+	display: block;
+	width: 100%;
+	padding: 5px;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+}
+
+button {
+	display: inline-block;
+	border: none;
+	padding: 5px 10px;
+	border-radius: 5px;
+	cursor: pointer;
+	outline: none;
+}
+
+.container {
+	width: 780px;
+	max-width: 90vw;
+	margin: 0 auto;
+}
+
+.lista-cadastros .cadastro {
+	position: relative;
+	background-color: #FFF;
+	border-radius: 10px;
+	margin-bottom: 30px;
+	padding: 20px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, .15);
+}
+
+.lista-cadastros .cadastro.com-cartaz {
+	overflow: hidden;
+	padding-left: 200px;
+}
+
+.lista-cadastros .cadastro .del {
+	position: absolute;
+	top: 0;
+	right: 0;
+	border: none;
+	background-color: transparent;
+	font-size: 20px;
+	line-height: 10px;
+	padding: 10px;
+	font-weight: bold;
+	overflow: hidden;
+	color: #FC6E51;
+}
+
+.lista-cadastros .cadastro .del:hover {
+	color: #E9573F;
+}
+
+.lista-cadastros .cadastro .del:after {
+	content: '\00D7';
+}
+
+.lista-cadastros .cadastro img {
+	position: absolute;
+	border-radius: 90px;
+	width: 180px;
+
+	max-height: 260px;
+
+	top: 50%;
+	left: 0;
+
+	transform: translateY(-50%);
+}
+
+.lista-cadastros .cadastro h1 {
+	margin: 0;
+	font-size: 1.5em;
+}
+
+.lista-cadastros .cadastro ul {
+	padding: 0;
+	list-style-position: inside;
+}
+
+.lista-cadastros .cadastro p {
+	margin: 0;
+}
+
+.form-cadastros {
+	margin-top: 30px;
+	padding: 20px;
+	background-color: #fff;
+	border-radius: 12px;
+}
+
+.form-cadastros h1 {
+	font-size: 2em;
+	margin-top: 0;
+}
+
+.form-cadastros .form-campo {
+	margin-bottom: 10px;
+}
+
+.form-cadastros .form-campo.pequeno input {
+	width: 100px;
+}
+
+.form-cadastros .form-campo.medio input {
+	width: 50%;
+}
+
+.form-cadastros .form-campo label {
+	display: inline-block;
+	margin-bottom: 3px;
+}
+
+.form-cadastros footer {
+	margin-top: 30px;
+	text-align: right;
+}
+
+.form-cadastros button[type="submit"] {
+	background-color: #5dc1b9;
+	color: #ffffff;
+}
+
+.form-cadastros button[type="submit"]:hover {
+	background-color: #A0D468;
+}
+
+.form-cadastros button[type="reset"] {
+	background-color: #AAB2BD;
+	color: #fff;
+}
+
+.form-cadastros button[type="reset"]:hover {
+	background-color: #CCD1D9;
+}
+
+hr {
+  border: none;                 /* remove o estilo padrão */
+  height: 4px;                  /* espessura da linha */
+  margin: 40px 0;               /* espaço em cima e embaixo */
+
+  background: rgba(255, 255, 255, 0.527); /* branco fosco/transparente */
+  
+  border-radius: 10px;          /* deixa suave nas pontas */
+}
