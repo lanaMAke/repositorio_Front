@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html ng-app="Pizzaria"> <!--CONECTADO AO MODULO-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria</title>
+
+    <!-- Chamada Js | Aplicação -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="Js/pizza.module.js"></script>
+    <script src="Js/pizza.controller.js"></script>
+
+
+</head>
+<body ng-controller="PizzariaController"><!--CONTROLE DA APLICAÇÃO | INTERAÇÃO-->
+    <h1>Hi alana</h1>
+    <h1>{{titulo}}</h1>
+    <br>
+    <p>{{aluno}}</p>
+    <br><p><h1>Olá  sr(a). {{name}}</h1></p>
+    <br><input type=" text" placeholder="Filtrar" ng-model="search"><br>
+    <ul>
+        <!--Campo para receber  o valor da filtragem -->
+        <li ng-repeat="item in pedido | filter : search track by $index">{{item}}</li>
+    </ul>
+
+    <input type="text" id="text" ng-model="name">
+
+    <!--Butão que adiciona elemento na lista -->
+    <button type="button" ng-click="send(name)">adicionar Pedido </button>
+</body>
+</html>
